@@ -22,6 +22,7 @@ Python 3.10 atau lebih baru. Bila Windows memblokir berkas scipy/sklearn
 | 4 | `python analisis_kesalahan.py` | ringkasan kasus Macet Total yang terlewat |
 | 5 | `python figs_b.py` | grafik di folder `fig/` (buat folder `fig` dulu bila belum ada) |
 | 6 | `streamlit run app.py` | aplikasi MVP di browser |
+| 7 | `python cv_cuaca.py` dan `python cv_cuaca2.py` | hasil uji cuaca pada HMM (Bagian IX paper) |
 
 Eksperimen Data A (tahap proposal): `cd data_a` lalu `python train.py dataset_traffic_bandung_2400.csv`.
 
@@ -42,8 +43,11 @@ Eksperimen Data A (tahap proposal): `cd data_a` lalu `python train.py dataset_tr
 | `eksperimen_b.py` | Pembagian data per hari, tuning RF (GroupKFold), evaluasi, fairness, bootstrap, 5 seed |
 | `biaya.py` | Keputusan berbasis matriks biaya kesalahan |
 | `analisis_kesalahan.py` | Analisis prediksi Macet Total yang terlewat |
+| `cv_cuaca.py` | Uji HMM dengan emisi bergantung cuaca (validasi silang per hari, hanya data latih) |
+| `cv_cuaca2.py` | Uji HMM dengan faktor cuaca pada matriks transisi (validasi silang per hari, hanya data latih) |
 | `figs_b.py` | Grafik laporan |
 | `app.py` | Aplikasi Streamlit |
+| `data_b_sekuensial.csv` | Data B hasil `gen_data_b.py` (seed 2026) |
 | `data_a/` | Dataset dan skrip Random Forest tahap proposal |
 
 ## Batasan
